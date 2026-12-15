@@ -33,7 +33,7 @@ function rankRindeResults(data, year, filters) {
     const previous = ranked[index - 1];
     rider.rank = previous && previous.count === rider.count ? previous.rank : index + 1;
   });
-  return ranked.filter(rider => rider.rank <= 10);
+  return ranked.filter(rider => rider.rank <= 20);
 }
 
 if (typeof document !== "undefined") {
@@ -83,7 +83,7 @@ if (typeof document !== "undefined") {
 
     status.className = data.complete ? "" : "error";
     const eventLabel = yearEvents.length === 1 ? "stevne" : "stevner";
-    status.textContent = `${riders.length} skyttarar i topp 10 · ${yearEvents.length} ${eventLabel} i arkivet${data.complete ? "" : " · Ufullstendig arkiv"}`;
+    status.textContent = `${riders.length} skyttarar i topp 20 · ${yearEvents.length} ${eventLabel} i arkivet${data.complete ? "" : " · Ufullstendig arkiv"}`;
     updated.textContent = data.updatedAt
       ? `Oppdatert ${new Intl.DateTimeFormat("nb-NO", { dateStyle: "short", timeStyle: "short", timeZone: "Europe/Oslo" }).format(new Date(data.updatedAt))}`
       : "";
