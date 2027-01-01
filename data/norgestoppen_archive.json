@@ -1,7 +1,7 @@
 {
   "start": "2026-10-01",
-  "end": "2026-12-31",
-  "updatedAt": "2026-12-31T13:46:55.494023+00:00",
+  "end": "2027-01-01",
+  "updatedAt": "2027-01-01T14:18:26.345519+00:00",
   "source": "https://mittdfs.no/hovedside/aktuelt-na/resultater/",
   "complete": true,
   "events": [
@@ -847014,6 +847014,15 @@
       "classifying": false
     },
     {
+      "id": "264769",
+      "name": "Ungdomsstemne desember 2026",
+      "date": "2026-12-01",
+      "type": "Inne - ikke kl.sett",
+      "url": "https://mittdfs.no/hovedside/aktuelt-na/resultater/?search=True&registered=&type=INIK&region=&year=2026&includeLocal=True&querystring=&eventId=264769",
+      "internal": true,
+      "classifying": false
+    },
+    {
       "id": "264425",
       "name": "Trening nr 4 ungene",
       "date": "2026-11-26",
@@ -954385,6 +954394,156 @@
       "inner": null,
       "eventId": "263871",
       "samlag": "Agder"
+    },
+    {
+      "shooter": "Malene Henjum-Reppen",
+      "club": "Sogndal",
+      "clubId": "10616",
+      "class": "Eldre rekrutt 14-15 år",
+      "exercise": "final",
+      "score": 341,
+      "inner": 7,
+      "eventId": "264769"
+    },
+    {
+      "shooter": "Håvard Flugheim",
+      "club": "Sogndal",
+      "clubId": "10616",
+      "class": "Eldre rekrutt 14-15 år",
+      "exercise": "final",
+      "score": 340,
+      "inner": 11,
+      "eventId": "264769"
+    },
+    {
+      "shooter": "Marie Eikevik",
+      "club": "Sogndal",
+      "clubId": "10616",
+      "class": "Eldre rekrutt 14-15 år",
+      "exercise": "final",
+      "score": 338,
+      "inner": 4,
+      "eventId": "264769"
+    },
+    {
+      "shooter": "Iver Berge Leirdal",
+      "club": "Leikanger",
+      "clubId": "10613",
+      "class": "Eldre rekrutt 14-15 år",
+      "exercise": "final",
+      "score": 335,
+      "inner": 7,
+      "eventId": "264769"
+    },
+    {
+      "shooter": "Edin Nyland Sværen",
+      "club": "Fjordane",
+      "clubId": "10636",
+      "class": "Eldre rekrutt 14-15 år",
+      "exercise": "final",
+      "score": 325,
+      "inner": 3,
+      "eventId": "264769"
+    },
+    {
+      "shooter": "Francis Isaac Hails Gjelsten",
+      "club": "Leikanger",
+      "clubId": "10613",
+      "class": "Eldre rekrutt 14-15 år",
+      "exercise": "final",
+      "score": 319,
+      "inner": 2,
+      "eventId": "264769"
+    },
+    {
+      "shooter": "Anna Kvam Holst",
+      "club": "Leikanger",
+      "clubId": "10613",
+      "class": "Rekrutt 11-13 år",
+      "exercise": "final",
+      "score": 337,
+      "inner": 5,
+      "eventId": "264769"
+    },
+    {
+      "shooter": "Nora Vangsnes Henjum",
+      "club": "Leikanger",
+      "clubId": "10613",
+      "class": "Rekrutt 11-13 år",
+      "exercise": "final",
+      "score": 331,
+      "inner": 6,
+      "eventId": "264769"
+    },
+    {
+      "shooter": "Kristine Menes",
+      "club": "Fjordane",
+      "clubId": "10636",
+      "class": "Rekrutt 11-13 år",
+      "exercise": "final",
+      "score": 330,
+      "inner": 4,
+      "eventId": "264769"
+    },
+    {
+      "shooter": "Tiril Njøs Høgheim",
+      "club": "Leikanger",
+      "clubId": "10613",
+      "class": "Rekrutt 11-13 år",
+      "exercise": "final",
+      "score": 326,
+      "inner": 7,
+      "eventId": "264769"
+    },
+    {
+      "shooter": "Lars Johan Røysum",
+      "club": "Leikanger",
+      "clubId": "10613",
+      "class": "Rekrutt 11-13 år",
+      "exercise": "final",
+      "score": 314,
+      "inner": 0,
+      "eventId": "264769"
+    },
+    {
+      "shooter": "Amanda Feten-Williams",
+      "club": "Fjordane",
+      "clubId": "10636",
+      "class": "Rekrutt 11-13 år",
+      "exercise": "final",
+      "score": 313,
+      "inner": 3,
+      "eventId": "264769"
+    },
+    {
+      "shooter": "Tuva Nyland Sværen",
+      "club": "Fjordane",
+      "clubId": "10636",
+      "class": "Rekrutt 11-13 år",
+      "exercise": "final",
+      "score": 312,
+      "inner": 3,
+      "eventId": "264769"
+    },
+    {
+      "shooter": "Trygve Seim Rendedal",
+      "club": "Fjordane",
+      "clubId": "10636",
+      "class": "Rekrutt 11-13 år",
+      "exercise": "final",
+      "score": 294,
+      "inner": 0,
+      "eventId": "264769"
+    },
+    {
+      "shooter": "Emilian Lillehauge Thorsnes",
+      "club": "Fjordane",
+      "clubId": "10636",
+      "class": "Rekrutt 11-13 år",
+      "exercise": "final",
+      "score": 272,
+      "inner": 2,
+      "eventId": "264769"
     },
     {
       "shooter": "Julian Knutsen",
